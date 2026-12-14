@@ -37,6 +37,7 @@
 !docker-compose.yml
 !run.sh
 !install.sh
+!.env.example
 # =====================================================================
 # Strict Overrides for Folders Whitelisted Above
 # =====================================================================
