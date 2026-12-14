@@ -35,6 +35,8 @@
 !README.md
 !entrypoint.sh
 !docker-compose.yml
+!run.sh
+!install.sh
 # =====================================================================
 # Strict Overrides for Folders Whitelisted Above
 # =====================================================================
